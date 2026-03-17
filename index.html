@@ -1,0 +1,134 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>テスト問題</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        h1, h2 {
+            color: #333;
+        }
+        .problem {
+            background-color: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .select-field {
+            margin-top: 10px;
+            width: 50%;
+            padding: 8px;
+        }
+        .answer-group {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+        .answer-group span {
+            display: inline-block;
+            margin-right: 15px;
+        }
+        .submit-btn {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        .submit-btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>テスト問題</h1>
+
+    <form action="https://script.google.com/macros/s/AKfycbzCAeFY1fdtLrdOUMBHKNWOVrI7DVEIMbjcCjqOGmm7-ODdGt7WlL-7HfxOUwvdj49DZw/exec" method="post">
+<p>
+  名前：
+  <input type="text" name="studentName" required>
+</p>
+        <div class="problem">
+            <h2>１．次の文章中の空欄[1]～[10]に当てはまる最も適切な語句を解答群からそれぞれ選び、答えなさい。</h2>
+            <p>私たちは買い物をする時、（　<select name="answer1" class="select-field">
+                <option value="インターネット">インターネット</option>
+                <option value="知的財産">知的財産</option>
+                <option value="知識">知識</option>
+                <option value="経験">経験</option>
+                <option value="知能">知能</option>
+                <option value="データ">データ</option>
+                <option value="ビッグデータ">ビッグデータ</option>
+                <option value="計測">計測</option>
+                <option value="技術">技術</option>
+            </select>）から必要な商品の情報を手に入れたり、CMやチラシから商品の内容や価格などの情報を手に入れたりする。情報とは、事物や出来事の内容や様子を示し、行動や意思を決めるときの判断材料になる事柄をいう。</p>
+
+            <p>（　<select name="answer2" class="select-field">
+                <option value="知識">知識</option>
+                <option value="情報技術">情報技術</option>
+                <option value="知的財産">知的財産</option>
+            </select>）は、情報を分析して問題解決に役立つように体系化したものである。[2]は蓄積され、自分自身や他者によって再利用されて新たな知識や技術を創出する。</p>
+
+            <p>新しい情報は、既存の情報や（　<select name="answer3" class="select-field">
+                <option value="データ">データ</option>
+                <option value="知識">知識</option>
+                <option value="経験">経験</option>
+            </select>）を用いて創られる。[3]は、実験、観察や観測、調査などによって得られる。情報技術の発達で、人や物、社会や自然から大量のデータを収集して（　<select name="answer4" class="select-field">
+                <option value="ビッグデータ">ビッグデータ</option>
+                <option value="データ">データ</option>
+                <option value="技術">技術</option>
+            </select>）として蓄積し、解析して問題解決に活用されている。</p>
+
+            <div class="answer-group">
+                <span>【[1]～[4]の解答群】</span>
+                <span>⓪IT　　　①インターネット　　②知的財産　　　　③知識　　④経験</span>
+                <span>⑤知能　　⑥データ　　　　　　⑦ビッグデータ　　⑧計測　　⑨技術</span>
+            </div>
+        </div>
+
+        <div class="problem">
+            <h2>２．次の文章中の空欄[11]～[15]に当てはまる最も適切な語句を解答群からそれぞれ選び、答えなさい。</h2>
+            <p>情報社会では、大きさや形がある具体的な（　<select name="answer11" class="select-field">
+                <option value="もの">もの</option>
+                <option value="事柄">事柄</option>
+                <option value="こと">こと</option>
+            </select>）だけでなく、情報のように形がない抽象的な（　<select name="answer12" class="select-field">
+                <option value="事柄">事柄</option>
+                <option value="もの">もの</option>
+                <option value="こと">こと</option>
+            </select>）も重要となる。一度つくられた情報は、完全に消えることがない。物体は、人に渡してしまうとなくなるが、情報は、人に伝えても自分の記憶からすぐに消え去ることはない。このように、消えずに残る性質を（　<select name="answer13" class="select-field">
+                <option value="残存性">残存性</option>
+                <option value="復元性">復元性</option>
+                <option value="複製性">複製性</option>
+            </select>）という。</p>
+
+            <p>情報は、比較的簡単にコピーすることができる。その性質を（　<select name="answer14" class="select-field">
+                <option value="複製性">複製性</option>
+                <option value="伝播性">伝播性</option>
+                <option value="デジタル性">デジタル性</option>
+            </select>）という。そして、情報は、伝わりやすく、広まりやすい。その性質を（　<select name="answer15" class="select-field">
+                <option value="伝播性">伝播性</option>
+                <option value="拡散性">拡散性</option>
+                <option value="電波性">電波性</option>
+            </select>）という。</p>
+
+            <div class="answer-group">
+                <span>【[11]～[15]の解答群】</span>
+                <span>⓪こと　　①伝播性　　②残存性　　③複製性　　④デジタル性</span>
+                <span>⑤拡散性　⑥もの　　　⑦事柄　　　⑧復元性　　⑨電波性</span>
+            </div>
+        </div>
+
+        <button type="submit" class="submit-btn">送信</button>
+    </form>
+
+</body>
+</html>
